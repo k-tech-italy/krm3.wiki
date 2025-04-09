@@ -36,7 +36,7 @@ Could have:
   - Permit (icon "P")
 
 1. If "Holiday" or "sick day": the entire day is blocked and all cells shows the relative symbol. One TimeEntry record is stored
-1. If "Permit": a form asking the number of hours with same granularity rules/checks of US001
+1. If "Approved Leave": a form asking the number of hours with same granularity rules/checks of US001
 
 Must have:
 - It must not be possible to add Holiday/Sick if another TimeEntry record exist for the day
